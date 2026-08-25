@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:0,get.php?username=longcalvin42@yahoo.com&password=C3129344075L&type=m3u
+#EXTVLCOPT:network-caching=1000
+http://tv14s.xyz:8080/get.php?username=longcalvin42@yahoo.com&password=C3129344075L&type=m3u
